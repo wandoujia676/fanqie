@@ -1,0 +1,36 @@
+# 下载的小说文件
+*.txt
+!使用说明.md
+
+# Cookie（敏感信息）
+cookie.txt
+
+# 进度文件
+*_progress.json
+
+# 日志
+*.log
+
+# 调试文件
+debug_*.html
+
+# 二维码
+*.png
+
+# 第三方项目
+xing-yv-downloader/
+
+# 测试脚本
+test_svip.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/

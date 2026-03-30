@@ -1,0 +1,43 @@
+{
+  "bookSourceComment": "番茄小说本地书源 - 需要先启动 book_source_server.py",
+  "bookSourceGroup": "本地书源",
+  "bookSourceName": "番茄小说(本地)",
+  "bookSourceType": 0,
+  "bookSourceUrl": "http://192.168.10.217:8080",
+  "customOrder": 0,
+  "enabled": true,
+  "enabledExplore": false,
+  "exploreUrl": "",
+  "lastUpdateTime": 1711507200000,
+  "respondTime": 180000,
+  "ruleBookInfo": {
+    "author": "$.author",
+    "coverUrl": "$.cover",
+    "intro": "$.intro",
+    "kind": "都市",
+    "lastChapter": "",
+    "name": "$.name",
+    "tocUrl": ""
+  },
+  "ruleContent": {
+    "content": "$.content"
+  },
+  "ruleExplore": {},
+  "ruleSearch": {
+    "author": "$.author",
+    "bookList": "$.books[*]",
+    "bookUrl": "http://192.168.10.217:8080/book?id=6835392756689406980",
+    "coverUrl": "$.cover",
+    "intro": "$.intro",
+    "kind": "都市",
+    "lastChapter": "",
+    "name": "$.name"
+  },
+  "ruleToc": {
+    "chapterList": "$.chapters[*]",
+    "chapterName": "$.title",
+    "chapterUrl": "http://192.168.10.217:8080/chapter?id={{$.id}}"
+  },
+  "searchUrl": "http://192.168.10.217:8080/search?q={{key}}",
+  "weight": 0
+}
